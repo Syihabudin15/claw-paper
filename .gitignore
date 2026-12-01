@@ -1,0 +1,9 @@
+# Rahasia — jangan pernah commit
+.env
+
+# Runtime state (opsional: hapus baris ini jika ingin melacak riwayat di git)
+node_modules/
+dist/
+*.log
+state.json
+trades.jsonl
