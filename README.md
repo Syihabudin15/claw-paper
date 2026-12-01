@@ -68,6 +68,25 @@ npm start
 
 > ⚠️ **Mode live** mengirim order NYATA. Uji dulu di `paper`, dan pastikan API key hanya punya izin trading + batasi IP.
 
+## Menjalankan dengan PM2 (production)
+
+Build dan jalankan melalui ecosystem:
+
+```powershell
+npm install
+npm run pm2:start
+```
+
+Perintah PM2 lainnya:
+
+```powershell
+npm run pm2:restart
+npm run pm2:stop
+npm run pm2:delete
+npm run pm2:logs
+pm2 save
+```
+
 ## Laporan Telegram
 Saat Telegram dikonfigurasi, bot mengirim:
 - 🟦 **Posisi dibuka** — pair, arah, entry, SL, TP, ukuran.

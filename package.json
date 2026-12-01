@@ -9,7 +9,12 @@
     "start": "node dist/index.js",
     "once": "node dist/index.js --once",
     "dev": "ts-node src/index.ts --once",
-    "watch": "tsc -w"
+    "watch": "tsc -w",
+    "pm2:start": "npm run build && pm2 start ecosystem.config.cjs --env production",
+    "pm2:restart": "npm run build && pm2 restart ecosystem.config.cjs --env production",
+    "pm2:stop": "pm2 stop ecosystem.config.cjs",
+    "pm2:delete": "pm2 delete ecosystem.config.cjs",
+    "pm2:logs": "pm2 logs claw"
   },
   "dependencies": {
     "dotenv": "^18.0.10",
@@ -18,6 +23,7 @@
   "devDependencies": {
     "@types/node": "^22.10.0",
     "@types/node-fetch": "^2.6.13",
+    "pm2": "^7.1.2",
     "ts-node": "^10.9.2",
     "typescript": "^5.7.0"
   }
